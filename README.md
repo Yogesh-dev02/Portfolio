@@ -1,6 +1,6 @@
 # Yogesh Srivastava · Developer portfolio
 
-[Visit the live portfolio](https://yogesh-dev02.github.io/) · [LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/)
+[Visit the live portfolio](https://yogesh-dev02.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/yogeshsrivastava2630177/)
 
 My portfolio brings together C programs, web applications, my BCA studies at PSIT Kanpur and my certifications. Visitors can explore projects by category and download my résumé.
 
@@ -9,7 +9,7 @@ My portfolio brings together C programs, web applications, my BCA studies at PSI
 - [index.html](index.html) contains the page, project descriptions and interactive controls.
 - [yogesh-profile.jpg](yogesh-profile.jpg) and [resume.pdf](resume.pdf) are the assets linked from the page.
 
-This repository is an independent copy. The live site continues to use its original GitHub Pages repository. Changes here do not update that deployment.
+GitHub Pages publishes this site from the root of the `main` branch.
 
 ## Run locally
 
@@ -25,4 +25,4 @@ Open [localhost on port 8000](http://127.0.0.1:8000/) in your browser.
 
 ---
 
-[Yogesh Srivastava](https://github.com/Yogesh-dev02) · [Portfolio](https://yogesh-dev02.github.io/)
+[Yogesh Srivastava](https://github.com/Yogesh-dev02) · [Portfolio](https://yogesh-dev02.github.io/Portfolio/)
