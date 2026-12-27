@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yogesh-dev02.github.io/Portfolio/</loc></url>
-  <url><loc>https://yogesh-dev02.github.io/Portfolio/projects/</loc></url>
+  <url><loc>https://yogesh-dev02.github.io/Portfolio/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://yogesh-dev02.github.io/Portfolio/projects/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://yogesh-dev02.github.io/Portfolio/projects/meetme-community/</loc></url>
   <url><loc>https://yogesh-dev02.github.io/Portfolio/projects/credvault/</loc></url>
   <url><loc>https://yogesh-dev02.github.io/Portfolio/projects/c-calculator/</loc></url>
   <url><loc>https://yogesh-dev02.github.io/Portfolio/projects/c-matrix-operations/</loc></url>
   <url><loc>https://yogesh-dev02.github.io/Portfolio/projects/c-student-management/</loc></url>
   <url><loc>https://yogesh-dev02.github.io/Portfolio/projects/c-bank-management/</loc></url>
+  <url><loc>https://yogesh-dev02.github.io/Portfolio/projects/civiclens-ai/</loc><lastmod>2026-12-27</lastmod></url>
 </urlset>
